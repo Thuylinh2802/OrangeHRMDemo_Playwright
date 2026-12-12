@@ -1,0 +1,22 @@
+{
+  "name": "orangehrmdemo_playwright",
+  "version": "1.0.0",
+  "description": "Automation test OrangeHRM Demo (https://opensource-demo.orangehrmlive.com) - Playwright + TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:trace": "playwright test --trace on",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "typescript", "orangehrm", "automation-test"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
